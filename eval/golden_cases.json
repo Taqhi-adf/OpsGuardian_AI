@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Production API outage",
+    "description": "Production down for all users. API returns HTTP 500.",
+    "expected_severity": "CRITICAL"
+  },
+  {
+    "title": "Database query timeout",
+    "description": "Database queries are slow and connections time out.",
+    "expected_severity": "HIGH"
+  },
+  {
+    "title": "Minor disk warning",
+    "description": "One test host reports disk usage above normal.",
+    "expected_severity": "MEDIUM"
+  }
+]
